@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "discord": {
+      "command": "node",
+      "args": ["<이 프로젝트의 절대경로>/build/index.js"],
+      "env": {
+        "DISCORD_BOT_TOKEN": "<봇 토큰>",
+        "DISCORD_GUILD_ID": "<서버(길드) ID>"
+      }
+    }
+  }
+}
